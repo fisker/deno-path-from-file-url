@@ -844,12 +844,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsr/std__path@npm:1.1.5":
-  version: 1.1.5
-  resolution: "@jsr/std__path@npm:1.1.5::__archiveUrl=https%3A%2F%2Fnpm.jsr.io%2F~%2F11%2F%40jsr%2Fstd__path%2F1.1.5.tgz"
+"@jsr/std__path@npm:1.1.6":
+  version: 1.1.6
+  resolution: "@jsr/std__path@npm:1.1.6::__archiveUrl=https%3A%2F%2Fnpm.jsr.io%2F~%2F11%2F%40jsr%2Fstd__path%2F1.1.6.tgz"
   dependencies:
     "@jsr/std__internal": "npm:^1.0.14"
-  checksum: 10/d6d8d0047a84c8f53f7363a071d0790cad154f0af5fc8e826cbbd586fc34baf23d2f698e037f7a015a59acffa5f84a7ae99dcba2547dacc9ddd3e8dbf2ba34fe
+  checksum: 10/9bc8105ceff8bc04a62e7a1da3463fd3c78e56e95f94f955fef8f20152464718715517294af63db0ce3b835de1fc6ae597e2f7d4d16e9e852963cc38021fcdf9
   languageName: node
   linkType: hard
 
@@ -1702,7 +1702,7 @@ __metadata:
     "@fisker/markdownlint-cli2-config": "npm:0.1.0"
     "@fisker/prettier-config": "npm:6.0.0"
     "@fisker/release-it-config": "npm:6.0.2"
-    "@jsr/std__path": "npm:1.1.5"
+    "@jsr/std__path": "npm:1.1.6"
     c8: "npm:11.0.0"
     del-cli: "npm:7.0.0"
     esbuild: "npm:0.28.1"
