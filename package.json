@@ -90,7 +90,7 @@
     "release-it": "20.2.0",
     "sort-package-json": "4.0.0"
   },
-  "packageManager": "yarn@4.17.0",
+  "packageManager": "yarn@4.17.1",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
