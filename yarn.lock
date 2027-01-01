@@ -876,10 +876,10 @@ __metadata:
 
 "@jsr/std__path@npm:1.1.6":
   version: 1.1.6
-  resolution: "@jsr/std__path@npm:1.1.6::__archiveUrl=https%3A%2F%2Fnpm.jsr.io%2F~%2F11%2F%40jsr%2Fstd__path%2F1.1.6.tgz"
+  resolution: "@jsr/std__path@npm:1.1.6"
   dependencies:
     "@jsr/std__internal": "npm:^1.0.14"
-  checksum: 10/9bc8105ceff8bc04a62e7a1da3463fd3c78e56e95f94f955fef8f20152464718715517294af63db0ce3b835de1fc6ae597e2f7d4d16e9e852963cc38021fcdf9
+  checksum: 10/142573e8acf0cb228c12955560f3b941b20c1035f8feba903696e4a76768526fe13583d281f0beb4711c07b99b1be362efecda74af40a5672ebf09d9ed32af68
   languageName: node
   linkType: hard
 
